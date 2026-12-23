@@ -1,0 +1,40 @@
+{
+  "name": "drawn-to-scale",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0 <23"
+  },
+  "exports": {
+    ".": "./src/core/index.ts"
+  },
+  "scripts": {
+    "cli": "node src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "benchmark": "node scripts/benchmark.ts",
+    "samples": "node scripts/samples.ts",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "jpeg-js": "0.4.4",
+    "pngjs": "7.0.0"
+  },
+  "optionalDependencies": {
+    "tesseract.js": "7.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "22.19.7",
+    "@types/pngjs": "6.0.5",
+    "tesseract.js-core": "7.0.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.5",
+    "vitest": "4.1.0"
+  }
+}

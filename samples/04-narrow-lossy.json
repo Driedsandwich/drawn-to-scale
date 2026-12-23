@@ -1,0 +1,176 @@
+{
+  "kind": "bar",
+  "orientation": "vertical",
+  "ticks": [
+    {
+      "pixel": 223,
+      "value": 0
+    },
+    {
+      "pixel": 178,
+      "value": 25
+    },
+    {
+      "pixel": 133,
+      "value": 50
+    },
+    {
+      "pixel": 88,
+      "value": 75
+    },
+    {
+      "pixel": 43,
+      "value": 100
+    }
+  ],
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+  ],
+  "truth": {
+    "plot": {
+      "x": 60,
+      "y": 43,
+      "width": 356,
+      "height": 180
+    },
+    "orientation": "vertical",
+    "baseline": 223,
+    "baselineValue": 0,
+    "bars": [
+      {
+        "rect": {
+          "x": 75,
+          "y": 193,
+          "width": 38,
+          "height": 30
+        },
+        "label": "A",
+        "value": 16.666666666666668,
+        "tip": 193
+      },
+      {
+        "rect": {
+          "x": 116,
+          "y": 64,
+          "width": 38,
+          "height": 159
+        },
+        "label": "B",
+        "value": 88.33333333333334,
+        "tip": 64
+      },
+      {
+        "rect": {
+          "x": 157,
+          "y": 172,
+          "width": 38,
+          "height": 51
+        },
+        "label": "C",
+        "value": 28.333333333333336,
+        "tip": 172
+      },
+      {
+        "rect": {
+          "x": 198,
+          "y": 57,
+          "width": 38,
+          "height": 166
+        },
+        "label": "D",
+        "value": 92.22222222222223,
+        "tip": 57
+      },
+      {
+        "rect": {
+          "x": 239,
+          "y": 93,
+          "width": 38,
+          "height": 130
+        },
+        "label": "E",
+        "value": 72.22222222222223,
+        "tip": 93
+      },
+      {
+        "rect": {
+          "x": 280,
+          "y": 153,
+          "width": 38,
+          "height": 70
+        },
+        "label": "F",
+        "value": 38.88888888888889,
+        "tip": 153
+      },
+      {
+        "rect": {
+          "x": 321,
+          "y": 113,
+          "width": 38,
+          "height": 110
+        },
+        "label": "G",
+        "value": 61.111111111111114,
+        "tip": 113
+      },
+      {
+        "rect": {
+          "x": 362,
+          "y": 58,
+          "width": 38,
+          "height": 165
+        },
+        "label": "H",
+        "value": 91.66666666666667,
+        "tip": 58
+      }
+    ],
+    "ticks": [
+      {
+        "pixel": 223,
+        "value": 0
+      },
+      {
+        "pixel": 178,
+        "value": 25
+      },
+      {
+        "pixel": 133,
+        "value": 50
+      },
+      {
+        "pixel": 88,
+        "value": 75
+      },
+      {
+        "pixel": 43,
+        "value": 100
+      }
+    ],
+    "valuePerPixel": 0.5555555555555556,
+    "gridlines": [
+      178,
+      133,
+      88,
+      43
+    ],
+    "style": {
+      "orientation": "vertical",
+      "truncated": false,
+      "dark": false,
+      "grid": "over",
+      "noise": "jpeg",
+      "antialias": true,
+      "narrow": true,
+      "count": 8
+    }
+  }
+}

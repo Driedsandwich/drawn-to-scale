@@ -1,0 +1,128 @@
+{
+  "kind": "bar",
+  "orientation": "vertical",
+  "ticks": [
+    {
+      "pixel": 279,
+      "value": 0
+    },
+    {
+      "pixel": 221,
+      "value": 20
+    },
+    {
+      "pixel": 163,
+      "value": 40
+    },
+    {
+      "pixel": 105,
+      "value": 60
+    },
+    {
+      "pixel": 47,
+      "value": 80
+    }
+  ],
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "truth": {
+    "plot": {
+      "x": 71,
+      "y": 47,
+      "width": 328,
+      "height": 232
+    },
+    "orientation": "vertical",
+    "baseline": 279,
+    "baselineValue": 0,
+    "bars": [
+      {
+        "rect": {
+          "x": 101,
+          "y": 142,
+          "width": 40,
+          "height": 137
+        },
+        "label": "A",
+        "value": 47.24137931034483,
+        "tip": 142
+      },
+      {
+        "rect": {
+          "x": 177,
+          "y": 71,
+          "width": 40,
+          "height": 208
+        },
+        "label": "B",
+        "value": 71.72413793103449,
+        "tip": 71
+      },
+      {
+        "rect": {
+          "x": 253,
+          "y": 83,
+          "width": 40,
+          "height": 196
+        },
+        "label": "C",
+        "value": 67.58620689655173,
+        "tip": 83
+      },
+      {
+        "rect": {
+          "x": 329,
+          "y": 217,
+          "width": 40,
+          "height": 62
+        },
+        "label": "D",
+        "value": 21.379310344827587,
+        "tip": 217
+      }
+    ],
+    "ticks": [
+      {
+        "pixel": 279,
+        "value": 0
+      },
+      {
+        "pixel": 221,
+        "value": 20
+      },
+      {
+        "pixel": 163,
+        "value": 40
+      },
+      {
+        "pixel": 105,
+        "value": 60
+      },
+      {
+        "pixel": 47,
+        "value": 80
+      }
+    ],
+    "valuePerPixel": 0.3448275862068966,
+    "gridlines": [
+      221,
+      163,
+      105,
+      47
+    ],
+    "style": {
+      "orientation": "vertical",
+      "truncated": false,
+      "dark": false,
+      "grid": "behind",
+      "noise": "none",
+      "antialias": true,
+      "narrow": false,
+      "count": 4
+    }
+  }
+}

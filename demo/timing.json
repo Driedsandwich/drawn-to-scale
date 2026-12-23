@@ -1,0 +1,161 @@
+[
+ {
+  "id": "S01",
+  "title": "Two bars that differ by 17 percent",
+  "voice": 11.54,
+  "seconds": 12.94,
+  "text": "The shortest bar is fifty-two and the tallest is sixty-one. In this chart the tall one looks more than five times as high. The numbers differ by seventeen percent.",
+  "sentences": [
+   {
+    "text": "The shortest bar is fifty-two and the tallest is sixty-one.",
+    "t0": 0.0,
+    "t1": 3.95
+   },
+   {
+    "text": "In this chart the tall one looks more than five times as high.",
+    "t0": 4.27,
+    "t1": 8.32
+   },
+   {
+    "text": "The numbers differ by seventeen percent.",
+    "t0": 8.64,
+    "t1": 11.22
+   }
+  ]
+ },
+ {
+  "id": "S02",
+  "title": "The factor is one division",
+  "voice": 14.89,
+  "seconds": 16.29,
+  "text": "The page measures the bars and reads the axis. It divides the percent change in height by the percent change in the numbers. The answer here is about twenty-six. Edward Tufte named this measure the Lie Factor.",
+  "sentences": [
+   {
+    "text": "The page measures the bars and reads the axis.",
+    "t0": 0.0,
+    "t1": 3.18
+   },
+   {
+    "text": "It divides the percent change in height by the percent change in the numbers.",
+    "t0": 3.5,
+    "t1": 8.41
+   },
+   {
+    "text": "The answer here is about twenty-six.",
+    "t0": 8.73,
+    "t1": 10.97
+   },
+   {
+    "text": "Edward Tufte named this measure the Lie Factor.",
+    "t0": 11.29,
+    "t1": 14.57
+   }
+  ]
+ },
+ {
+  "id": "S03",
+  "title": "Moving the axis changes only the picture",
+  "voice": 12.52,
+  "seconds": 13.92,
+  "text": "On the right are the same four numbers. I move the start of the axis from fifty down to zero. The bars settle and the factor falls to one. The numbers are unchanged.",
+  "sentences": [
+   {
+    "text": "On the right are the same four numbers.",
+    "t0": 0.0,
+    "t1": 2.54
+   },
+   {
+    "text": "I move the start of the axis from fifty down to zero.",
+    "t0": 2.86,
+    "t1": 6.66
+   },
+   {
+    "text": "The bars settle and the factor falls to one.",
+    "t0": 6.98,
+    "t1": 10.09
+   },
+   {
+    "text": "The numbers are unchanged.",
+    "t0": 10.41,
+    "t1": 12.2
+   }
+  ]
+ },
+ {
+  "id": "S04",
+  "title": "An unreadable axis gets no answer",
+  "voice": 12.22,
+  "seconds": 13.62,
+  "text": "When it cannot read the axis, it does not guess. I click three marks on the axis and type their values, fifty, fifty-six and sixty. The bars are measured from there.",
+  "sentences": [
+   {
+    "text": "When it cannot read the axis, it does not guess.",
+    "t0": 0.0,
+    "t1": 3.33
+   },
+   {
+    "text": "I click three marks on the axis and type their values, fifty, fifty-six and sixty.",
+    "t0": 3.65,
+    "t1": 9.62
+   },
+   {
+    "text": "The bars are measured from there.",
+    "t0": 9.94,
+    "t1": 11.9
+   }
+  ]
+ },
+ {
+  "id": "S05",
+  "title": "It misread 4 of 240 test charts",
+  "voice": 14.89,
+  "seconds": 16.29,
+  "text": "I drew two hundred and forty charts it had not been tuned on. It read one hundred and seventy, gave no answer for sixty-six, and misread four. It never reported a cut axis on a chart that starts at zero.",
+  "sentences": [
+   {
+    "text": "I drew two hundred and forty charts it had not been tuned on.",
+    "t0": 0.0,
+    "t1": 4.03
+   },
+   {
+    "text": "It read one hundred and seventy, gave no answer for sixty-six, and misread four.",
+    "t0": 4.35,
+    "t1": 9.94
+   },
+   {
+    "text": "It never reported a cut axis on a chart that starts at zero.",
+    "t0": 10.26,
+    "t1": 14.57
+   }
+  ]
+ },
+ {
+  "id": "S06",
+  "title": "A high factor says nothing about intent",
+  "voice": 14.53,
+  "seconds": 15.93,
+  "text": "These charts were drawn by software. I have not measured it on published charts. It handles simple bars in one series. A cut axis can be the right choice, and the factor does not tell you why it was cut.",
+  "sentences": [
+   {
+    "text": "These charts were drawn by software.",
+    "t0": 0.0,
+    "t1": 2.43
+   },
+   {
+    "text": "I have not measured it on published charts.",
+    "t0": 2.75,
+    "t1": 5.42
+   },
+   {
+    "text": "It handles simple bars in one series.",
+    "t0": 5.74,
+    "t1": 8.43
+   },
+   {
+    "text": "A cut axis can be the right choice, and the factor does not tell you why it was cut.",
+    "t0": 8.75,
+    "t1": 14.21
+   }
+  ]
+ }
+]

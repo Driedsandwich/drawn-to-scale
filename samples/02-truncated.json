@@ -1,0 +1,116 @@
+{
+  "kind": "bar",
+  "orientation": "vertical",
+  "ticks": [
+    {
+      "pixel": 215,
+      "value": 15
+    },
+    {
+      "pixel": 172,
+      "value": 20
+    },
+    {
+      "pixel": 129,
+      "value": 25
+    },
+    {
+      "pixel": 86,
+      "value": 30
+    },
+    {
+      "pixel": 43,
+      "value": 35
+    }
+  ],
+  "labels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "truth": {
+    "plot": {
+      "x": 66,
+      "y": 43,
+      "width": 348,
+      "height": 172
+    },
+    "orientation": "vertical",
+    "baseline": 215,
+    "baselineValue": 15,
+    "bars": [
+      {
+        "rect": {
+          "x": 101,
+          "y": 96,
+          "width": 61,
+          "height": 119
+        },
+        "label": "A",
+        "value": 28.837209302325583,
+        "tip": 96
+      },
+      {
+        "rect": {
+          "x": 209,
+          "y": 185,
+          "width": 61,
+          "height": 30
+        },
+        "label": "B",
+        "value": 18.488372093023255,
+        "tip": 185
+      },
+      {
+        "rect": {
+          "x": 317,
+          "y": 82,
+          "width": 61,
+          "height": 133
+        },
+        "label": "C",
+        "value": 30.46511627906977,
+        "tip": 82
+      }
+    ],
+    "ticks": [
+      {
+        "pixel": 215,
+        "value": 15
+      },
+      {
+        "pixel": 172,
+        "value": 20
+      },
+      {
+        "pixel": 129,
+        "value": 25
+      },
+      {
+        "pixel": 86,
+        "value": 30
+      },
+      {
+        "pixel": 43,
+        "value": 35
+      }
+    ],
+    "valuePerPixel": 0.11627906976744186,
+    "gridlines": [
+      172,
+      129,
+      86,
+      43
+    ],
+    "style": {
+      "orientation": "vertical",
+      "truncated": true,
+      "dark": false,
+      "grid": "behind",
+      "noise": "none",
+      "antialias": true,
+      "narrow": false,
+      "count": 3
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "kind": "bar",
+  "orientation": "horizontal",
+  "ticks": [
+    {
+      "pixel": 57,
+      "value": 60
+    },
+    {
+      "pixel": 134,
+      "value": 70
+    },
+    {
+      "pixel": 211,
+      "value": 80
+    },
+    {
+      "pixel": 288,
+      "value": 90
+    },
+    {
+      "pixel": 365,
+      "value": 100
+    }
+  ],
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "truth": {
+    "plot": {
+      "x": 57,
+      "y": 43,
+      "width": 308,
+      "height": 192
+    },
+    "orientation": "horizontal",
+    "baseline": 57,
+    "baselineValue": 60,
+    "bars": [
+      {
+        "rect": {
+          "x": 58,
+          "y": 64,
+          "width": 284,
+          "height": 19
+        },
+        "label": "A",
+        "value": 97.01298701298701,
+        "tip": 342
+      },
+      {
+        "rect": {
+          "x": 58,
+          "y": 97,
+          "width": 193,
+          "height": 19
+        },
+        "label": "B",
+        "value": 85.19480519480518,
+        "tip": 251
+      },
+      {
+        "rect": {
+          "x": 58,
+          "y": 130,
+          "width": 131,
+          "height": 19
+        },
+        "label": "C",
+        "value": 77.14285714285714,
+        "tip": 189
+      },
+      {
+        "rect": {
+          "x": 58,
+          "y": 163,
+          "width": 134,
+          "height": 19
+        },
+        "label": "D",
+        "value": 77.53246753246754,
+        "tip": 192
+      },
+      {
+        "rect": {
+          "x": 58,
+          "y": 196,
+          "width": 101,
+          "height": 19
+        },
+        "label": "E",
+        "value": 73.24675324675324,
+        "tip": 159
+      }
+    ],
+    "ticks": [
+      {
+        "pixel": 57,
+        "value": 60
+      },
+      {
+        "pixel": 134,
+        "value": 70
+      },
+      {
+        "pixel": 211,
+        "value": 80
+      },
+      {
+        "pixel": 288,
+        "value": 90
+      },
+      {
+        "pixel": 365,
+        "value": 100
+      }
+    ],
+    "valuePerPixel": 0.12987012987012986,
+    "gridlines": [
+      134,
+      211,
+      288,
+      365
+    ],
+    "style": {
+      "orientation": "horizontal",
+      "truncated": true,
+      "dark": true,
+      "grid": "behind",
+      "noise": "additive",
+      "antialias": true,
+      "narrow": false,
+      "count": 5
+    }
+  }
+}

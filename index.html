@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Drawn to Scale</title>
+  <script type="module" src="/src/app/main.ts"></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <h1>Drawn to Scale</h1>
+      <p>Measure how far a bar chart stretches the numbers behind it.</p>
+    </header>
+
+    <section class="comparison" aria-label="Chart comparison">
+      <div class="chart-panel original">
+        <header class="chart-header">
+          <h2>Original image</h2>
+          <p id="baseline-value" hidden></p>
+        </header>
+        <figure id="preview" hidden>
+          <div class="image-stage">
+            <img id="image" alt="Original chart image" draggable="false">
+            <svg id="original-chart" class="plot" aria-hidden="true" hidden></svg>
+            <div id="tick-marks" aria-hidden="true"></div>
+          </div>
+          <figcaption id="image-caption"></figcaption>
+        </figure>
+      </div>
+
+      <div class="factor-panel">
+        <div id="original-factor" hidden>
+          <h2>Lie Factor</h2>
+          <p id="factor-value" class="factor-value"></p>
+          <p id="factor-formula" class="formula"></p>
+          <p class="factor-description">Change in bar length, in pixels, divided by change in value</p>
+          <p id="factor-pair" class="factor-pair"></p>
+        </div>
+        <div id="comparison-pending">
+          <h2 id="pending-title"></h2>
+          <p id="pending-help"></p>
+          <button id="manual-next" type="button" hidden>Type axis values</button>
+        </div>
+      </div>
+
+      <div class="chart-panel redraw">
+        <header class="chart-header">
+          <h2>Redrawn chart</h2>
+          <p id="redraw-baseline" hidden></p>
+        </header>
+        <svg id="redraw-chart" class="plot" role="img" viewBox="0 0 416 240" hidden></svg>
+        <p class="chart-placeholder" id="redraw-placeholder">The redraw appears here once there’s a comparison.</p>
+      </div>
+      <div id="axis-tools" hidden>
+        <div id="axis-control">
+          <label for="axis-start">Axis start</label>
+          <input id="axis-start" type="range" min="0" step="any">
+          <output id="axis-value" for="axis-start" aria-live="off"></output>
+        </div>
+        <div class="redraw-actions">
+          <p id="factor-summary" aria-live="polite" aria-atomic="true"></p>
+          <button id="play-axis" type="button">Play to zero</button>
+        </div>
+      </div>
+      <p class="intent-note">A high factor does not mean someone meant to mislead.</p>
+    </section>
+
+    <section class="input-area" aria-labelledby="input-heading">
+      <div class="input-row">
+        <div>
+          <h2 id="input-heading">Try a chart</h2>
+          <p id="file-help">Choose, drop, or paste a PNG or JPEG. Nothing is uploaded.</p>
+        </div>
+        <div class="file-control">
+          <label for="file">Choose a chart image</label>
+          <input id="file" type="file" accept="image/png,image/jpeg,.png,.jpg,.jpeg" aria-describedby="file-help">
+        </div>
+      </div>
+      <p id="status" role="status" aria-live="polite" aria-atomic="true"></p>
+      <div id="working" hidden>
+        <label for="progress">Analysis progress</label>
+        <progress id="progress" max="4" value="0"></progress>
+        <button id="cancel" type="button">Cancel analysis</button>
+      </div>
+      <details class="disclosure" id="example-picker">
+        <summary>Examples</summary>
+        <div id="examples" role="group" aria-label="Examples"></div>
+      </details>
+      <details class="disclosure" id="settings">
+        <summary>Image settings</summary>
+        <div class="checkbox-row">
+          <input id="skip-ocr" type="checkbox">
+          <label for="skip-ocr">Enter axis values manually when opening images</label>
+        </div>
+      </details>
+    </section>
+    <details id="manual" class="disclosure" hidden>
+      <summary>Type the axis values yourself</summary>
+      <p id="manual-help">Enter two visible positions and their values. If both values are positive, enter a third tick to confirm the scale. Each tick position allows for 2 px of placement error. For vertical bars, positions are y pixels from the top. For horizontal bars, use x pixels from the left.</p>
+      <label for="mark">Coordinate to pick on the image</label>
+      <select id="mark" aria-describedby="mark-help"></select>
+      <p id="mark-help">Choose a coordinate, then click its position on the <a href="#preview">chart image</a>. You can also type the position.</p>
+      <label for="orientation">Bar orientation</label>
+      <select id="orientation">
+        <option value="vertical">Vertical</option>
+        <option value="horizontal">Horizontal</option>
+      </select>
+      <fieldset aria-describedby="manual-help">
+        <legend>First axis point</legend>
+        <label for="tick-1">First axis position (px)</label>
+        <input id="tick-1" type="number" min="0" step="any">
+        <label for="value-1">First axis value</label>
+        <input id="value-1" type="number" step="any">
+      </fieldset>
+      <fieldset aria-describedby="manual-help">
+        <legend>Second axis point</legend>
+        <label for="tick-2">Second axis position (px)</label>
+        <input id="tick-2" type="number" min="0" step="any">
+        <label for="value-2">Second axis value</label>
+        <input id="value-2" type="number" step="any">
+      </fieldset>
+      <fieldset aria-describedby="manual-help">
+        <legend>Third axis point</legend>
+        <label for="tick-3">Third axis position (px)</label>
+        <input id="tick-3" type="number" min="0" step="any">
+        <label for="value-3">Third axis value</label>
+        <input id="value-3" type="number" step="any">
+      </fieldset>
+      <fieldset>
+        <legend>Bar geometry</legend>
+        <p>Use the detected bars or mark at least two bars. Mark each tip opposite the baseline. For the two edges, use x pixels for vertical bars and y pixels for horizontal bars.</p>
+        <label for="baseline">Bar baseline (px)</label>
+        <input id="baseline" type="number" min="0" step="any">
+        <div id="manual-bars"></div>
+        <button id="add-bar" type="button">Add a bar marking</button>
+      </fieldset>
+    </details>
+
+    <details id="chart-details" class="disclosure" hidden>
+      <summary>Chart image and measurements</summary>
+      <p id="image-metadata"></p>
+      <section id="reads" aria-labelledby="reads-heading" hidden>
+        <h2 id="reads-heading">Axis labels</h2>
+        <p id="scale-note" hidden></p>
+        <div class="table-wrap"><table>
+          <caption>Detected label positions and editable values</caption>
+          <thead>
+            <tr><th scope="col">Position (px)</th><th scope="col">OCR text</th><th scope="col">Value</th><th scope="col">Status</th></tr>
+          </thead>
+          <tbody id="label-rows"></tbody>
+        </table></div>
+      </section>
+      <section id="overlay" aria-labelledby="overlay-heading" hidden>
+        <h2 id="overlay-heading">Image geometry</h2>
+        <p id="geometry-summary"></p>
+        <div class="table-wrap"><table>
+          <caption>Bars in image pixels</caption>
+          <thead><tr><th scope="col">Bar</th><th scope="col">X</th><th scope="col">Y</th><th scope="col">Width</th><th scope="col">Height</th><th scope="col">Tip</th></tr></thead>
+          <tbody id="geometry-rows"></tbody>
+        </table></div>
+      </section>
+      <section id="result" aria-labelledby="result-heading" hidden>
+        <h2 id="result-heading">Measurement</h2>
+        <div class="table-wrap"><table>
+          <caption>Original image arithmetic</caption>
+          <thead><tr><th scope="col">Quantity</th><th scope="col">Smallest to largest</th><th scope="col">First to last</th></tr></thead>
+          <tbody id="original-factor-rows"></tbody>
+        </table></div>
+        <div class="table-wrap"><table>
+          <caption>Comparison arithmetic</caption>
+          <thead><tr><th scope="col">Quantity</th><th scope="col">Smallest to largest</th><th scope="col">First to last</th></tr></thead>
+          <tbody id="factor-rows"></tbody>
+        </table></div>
+        <div class="table-wrap"><table>
+          <caption>Zero-based redraw values and current drawn lengths</caption>
+          <thead><tr><th scope="col">Bar</th><th scope="col">Value from zero</th><th scope="col">Current length (px)</th></tr></thead>
+          <tbody id="redraw-rows"></tbody>
+        </table></div>
+      </section>
+    </details>
+  </main>
+</body>
+</html>
