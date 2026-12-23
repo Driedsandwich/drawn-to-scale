@@ -1,5 +1,11 @@
 # Drawn to Scale
 
+Measure how far a bar chart stretches the numbers behind it.
+
+**Try it in your browser: https://driedsandwich.github.io/drawn-to-scale/** (no account, nothing to install)
+
+Built during GenHacks 2026.
+
 A local TypeScript engine for measuring the difference between drawn bar lengths and the values they represent. It detects geometry in an RGBA image, calibrates pixels from tick labels, reports the measurements and supplies data for a redraw with a zero baseline. The browser app analyzes bar images. The JSON CLI also compares marked line points with a zero-based line plot of the same size.
 
 ## Run the browser app
@@ -123,7 +129,7 @@ export function analyze(image: Image) {
 
 ## Verification and samples
 
-The GitHub Actions workflow runs the locked install, strict typecheck, and tests on Node 22 with read-only repository permissions. Unit tests use fake OCR providers and need no traineddata file.
+Run the strict typecheck and tests on Node 22. Unit tests use fake OCR providers and need no traineddata file.
 
 ```sh
 npm run typecheck
